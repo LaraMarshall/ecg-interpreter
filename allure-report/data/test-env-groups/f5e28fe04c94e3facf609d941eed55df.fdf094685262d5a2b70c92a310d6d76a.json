@@ -1,1 +1,1 @@
-{"id":"f5e28fe04c94e3facf609d941eed55df.fdf094685262d5a2b70c92a310d6d76a","fullName":"tests.test_interpreter#test_interpret_ecg","name":"Проверка интерпретации ЭКГ: arrhythmia_reading","status":"passed","testResultsByEnv":{"default":"d95607050621bd063131259166992e32"}}
+{"id":"f5e28fe04c94e3facf609d941eed55df.fdf094685262d5a2b70c92a310d6d76a","fullName":"tests.test_interpreter#test_interpret_ecg","name":"Проверка интерпретации ЭКГ: arrhythmia_reading","status":"passed","testResultsByEnv":{"default":"6381b809a3610f8d044b840baf97d401"}}

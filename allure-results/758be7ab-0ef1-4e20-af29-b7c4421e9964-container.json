@@ -1,1 +1,0 @@
-{"uuid": "999ef7a6-d525-408f-84c5-50beeb8e2008", "befores": [{"name": "fixture_name", "status": "passed", "start": 1795990646137, "stop": 1795990646137}], "afters": [{"name": "fixture_name::<lambda>", "start": 1795990646144}], "start": 1795990646137, "stop": 1795990646144}

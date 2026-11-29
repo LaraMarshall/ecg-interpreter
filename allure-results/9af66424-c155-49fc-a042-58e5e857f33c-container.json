@@ -1,1 +1,0 @@
-{"uuid": "0cab62be-7e4d-4e80-8038-dd375ea7bc24", "befores": [{"name": "heart_rate", "status": "passed", "start": 1795990646231, "stop": 1795990646231}], "afters": [{"name": "heart_rate::<lambda>", "start": 1795990646234}], "start": 1795990646231, "stop": 1795990646234}

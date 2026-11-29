@@ -1,0 +1,1 @@
+{"id":"439c2159abc0426e1814ba6f89319433.755418e93101d2de8b2b788103a8297d","fullName":"tests.test_heart_rate_analyzer#test_heart_rate_range_invalid_data","name":"Проверка негативных сценариев для [inf, 50, 60]","status":"failed","testResultsByEnv":{"default":"f9e67b2ba347f7bf42871941db7b35f2"}}

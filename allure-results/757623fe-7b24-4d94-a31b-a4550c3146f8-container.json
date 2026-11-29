@@ -1,1 +1,0 @@
-{"uuid": "b19d01f7-6b8b-439b-b616-7ff32709bc0f", "children": ["f69236c1-3425-4182-be10-9d50d7d75759"], "befores": [{"name": "infarction_reading", "status": "passed", "start": 1795990645983, "stop": 1795990645983}], "afters": [{"name": "infarction_reading::<lambda>", "start": 1795990645984}], "start": 1795990645983, "stop": 1795990645984}

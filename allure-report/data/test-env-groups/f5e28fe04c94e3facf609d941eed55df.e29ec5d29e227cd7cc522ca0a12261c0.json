@@ -1,1 +1,1 @@
-{"id":"f5e28fe04c94e3facf609d941eed55df.e29ec5d29e227cd7cc522ca0a12261c0","fullName":"tests.test_interpreter#test_interpret_ecg","name":"Проверка интерпретации ЭКГ: normal_reading","status":"passed","testResultsByEnv":{"default":"3a80566c36c61c2b55cf6af60b52a8f3"}}
+{"id":"f5e28fe04c94e3facf609d941eed55df.e29ec5d29e227cd7cc522ca0a12261c0","fullName":"tests.test_interpreter#test_interpret_ecg","name":"Проверка интерпретации ЭКГ: normal_reading","status":"passed","testResultsByEnv":{"default":"e762fb48c742d669e1d4b50c58c9c62a"}}

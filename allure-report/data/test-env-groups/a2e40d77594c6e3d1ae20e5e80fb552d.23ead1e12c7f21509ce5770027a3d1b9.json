@@ -1,1 +1,1 @@
-{"id":"a2e40d77594c6e3d1ae20e5e80fb552d.23ead1e12c7f21509ce5770027a3d1b9","fullName":"tests.test_interpreter#test_interpret_ecg_priority","name":"Проверка приоритетов: ST_elevation_q_wave_reading","status":"passed","testResultsByEnv":{"default":"d9d5e9e397b6c89d9d3854e5076e0b42"}}
+{"id":"a2e40d77594c6e3d1ae20e5e80fb552d.23ead1e12c7f21509ce5770027a3d1b9","fullName":"tests.test_interpreter#test_interpret_ecg_priority","name":"Проверка приоритетов: ST_elevation_q_wave_reading","status":"passed","testResultsByEnv":{"default":"2adf388029774474e329f45bd2810724"}}

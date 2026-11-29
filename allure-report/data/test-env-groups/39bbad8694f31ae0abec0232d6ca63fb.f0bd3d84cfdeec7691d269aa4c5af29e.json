@@ -1,1 +1,1 @@
-{"id":"39bbad8694f31ae0abec0232d6ca63fb.f0bd3d84cfdeec7691d269aa4c5af29e","fullName":"tests.test_heart_rate_analyzer#test_analyze_heart_rate","name":"Проверка граничных значений ЧСС: 60.0","status":"passed","testResultsByEnv":{"default":"3ec91013a93d1d5860185f5c69caf119"}}
+{"id":"39bbad8694f31ae0abec0232d6ca63fb.f0bd3d84cfdeec7691d269aa4c5af29e","fullName":"tests.test_heart_rate_analyzer#test_analyze_heart_rate","name":"Проверка граничных значений ЧСС: 60.0","status":"passed","testResultsByEnv":{"default":"28449d26d4c401135c0869ac9fc50693"}}

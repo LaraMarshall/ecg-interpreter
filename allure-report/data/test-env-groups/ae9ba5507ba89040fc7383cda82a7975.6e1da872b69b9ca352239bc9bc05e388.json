@@ -1,1 +1,1 @@
-{"id":"ae9ba5507ba89040fc7383cda82a7975.6e1da872b69b9ca352239bc9bc05e388","fullName":"tests.test_heart_rate_analyzer#test_analyze_heart_rate_invalid","name":"Проверка негативных сценариев: inf","status":"passed","testResultsByEnv":{"default":"b1b018e40a08f5f5036e1fd969704cfc"}}
+{"id":"ae9ba5507ba89040fc7383cda82a7975.6e1da872b69b9ca352239bc9bc05e388","fullName":"tests.test_heart_rate_analyzer#test_analyze_heart_rate_invalid","name":"Проверка негативных сценариев: inf","status":"passed","testResultsByEnv":{"default":"8e10c1430f3bf782476027e03f46da05"}}

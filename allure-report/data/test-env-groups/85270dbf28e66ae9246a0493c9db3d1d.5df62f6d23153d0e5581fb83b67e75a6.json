@@ -1,0 +1,1 @@
+{"id":"85270dbf28e66ae9246a0493c9db3d1d.5df62f6d23153d0e5581fb83b67e75a6","fullName":"tests.test_heart_rate_analyzer#test_average_heart_rate","name":"Проверка среднего значения ЧСС для [60, 80, 100]","status":"passed","testResultsByEnv":{"default":"21b187c214d40078b959e35c4e7b333d"}}

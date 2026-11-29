@@ -70,3 +70,12 @@ def irregular_rhythm_q_wave_reading(make_reading):
 @pytest.fixture
 def q_wave_high_heart_rate_reading(make_reading):
     return make_reading(q_wave=True, heart_rate=120.0)
+
+@pytest.fixture
+def make_dataset(make_reading):
+    def _make(heart_rates: list[float]) -> list[ECGData]:
+        return [
+            make_reading(heart_rate=hr)
+            for hr in heart_rates
+        ]
+    return _make

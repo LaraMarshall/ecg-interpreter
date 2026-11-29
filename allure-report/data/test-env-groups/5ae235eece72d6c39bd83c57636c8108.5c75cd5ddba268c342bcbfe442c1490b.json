@@ -1,1 +1,1 @@
-{"id":"5ae235eece72d6c39bd83c57636c8108.5c75cd5ddba268c342bcbfe442c1490b","fullName":"tests.test_interpreter#test_interpret_ecg_boundary","name":"Граничные значения ЧСС: 100.0","status":"passed","testResultsByEnv":{"default":"988ce218e18fd5fc64e54ef58698a4fe"}}
+{"id":"5ae235eece72d6c39bd83c57636c8108.5c75cd5ddba268c342bcbfe442c1490b","fullName":"tests.test_interpreter#test_interpret_ecg_boundary","name":"Граничные значения ЧСС: 100.0","status":"passed","testResultsByEnv":{"default":"d36084889439bd60cf5860338b56fb92"}}

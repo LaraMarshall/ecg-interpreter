@@ -1,0 +1,1 @@
+{"id":"7c1ccdc7388b9fd69f0185e291d59592.d41d8cd98f00b204e9800998ecf8427e","fullName":"tests.test_heart_rate_analyzer#test_average_heart_rate_empty_data","name":"Пустой набор вызывает ValueError","status":"passed","testResultsByEnv":{"default":"67935ff3077e956d2aa3c875aa340f07"}}

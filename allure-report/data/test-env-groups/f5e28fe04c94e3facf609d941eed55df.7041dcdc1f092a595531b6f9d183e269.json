@@ -1,1 +1,1 @@
-{"id":"f5e28fe04c94e3facf609d941eed55df.7041dcdc1f092a595531b6f9d183e269","fullName":"tests.test_interpreter#test_interpret_ecg","name":"Проверка интерпретации ЭКГ: bradycardia_reading","status":"passed","testResultsByEnv":{"default":"0c5420fa7c2dcca624ae49d6e6a85a37"}}
+{"id":"f5e28fe04c94e3facf609d941eed55df.7041dcdc1f092a595531b6f9d183e269","fullName":"tests.test_interpreter#test_interpret_ecg","name":"Проверка интерпретации ЭКГ: bradycardia_reading","status":"passed","testResultsByEnv":{"default":"dfd431927f3d18505ceef8f713892538"}}
