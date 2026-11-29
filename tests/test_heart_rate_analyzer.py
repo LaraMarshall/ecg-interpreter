@@ -1,23 +1,23 @@
 from math import inf, nan
 import pytest
-
 from ecg_interpreter.consts.consts import LOW_HEART_RATE, HIGH_HEART_RATE, MAX_HEART_RATE
 from ecg_interpreter.ecg.heart_rate_analyser import analyze_heart_rate
 from ecg_interpreter.models.interpretation import Diagnosis
 
-EXTREME_HEART_RATE = MAX_HEART_RATE + 1
-NORMAL_HEART_RATE = 85
+EXTREME_HEART_RATE = MAX_HEART_RATE + 0.001
+NORMAL_HEART_RATE = 75
 
 @pytest.mark.parametrize(
     "heart_rate, expected_diagnosis",
     [
-        (LOW_HEART_RATE - 1, Diagnosis.BRADYCARDIA),
+        (LOW_HEART_RATE - 0.1, Diagnosis.BRADYCARDIA),
         (LOW_HEART_RATE, Diagnosis.NORMAL),
-        (LOW_HEART_RATE + 1, Diagnosis.NORMAL),
+        (LOW_HEART_RATE + 0.1, Diagnosis.NORMAL),
         (NORMAL_HEART_RATE, Diagnosis.NORMAL),
-        (HIGH_HEART_RATE - 1, Diagnosis.NORMAL),
+        (HIGH_HEART_RATE - 0.1, Diagnosis.NORMAL),
         (HIGH_HEART_RATE, Diagnosis.NORMAL),
-        (HIGH_HEART_RATE + 1, Diagnosis.TACHYCARDIA)
+        (HIGH_HEART_RATE + 0.1, Diagnosis.TACHYCARDIA),
+        (MAX_HEART_RATE, Diagnosis.TACHYCARDIA)
     ]
 )
 
@@ -30,6 +30,7 @@ def test_analyze_heart_rate(heart_rate, expected_diagnosis):
     [
         (None, "пустыми"),
         (-5, "отрицательным"),
+        (-0.0001, "отрицательным"),
         (EXTREME_HEART_RATE, "невозможно"),
         (nan, "конечным"),
         (inf, "невозможно"),

@@ -43,3 +43,30 @@ def arrhythmia_reading(make_reading):
 def previous_infarction_reading(make_reading):
     return make_reading(q_wave=True)
 
+@pytest.fixture
+def bradycardia_reading(make_reading):
+    return make_reading(heart_rate=50.0)
+
+@pytest.fixture
+def tachycardia_reading(make_reading):
+    return make_reading(heart_rate=120.0)
+
+@pytest.fixture
+def ST_elevation_q_wave_reading(make_reading):
+    return make_reading(st_segment=STSegment.ELEVATION, q_wave=True)
+
+@pytest.fixture
+def ST_elevation_irregular_rhythm_reading(make_reading):
+    return make_reading(st_segment=STSegment.ELEVATION, rhythm=Rhythm.IRREGULAR)
+
+@pytest.fixture
+def ST_depression_irregular_rhythm_reading(make_reading):
+    return make_reading(st_segment=STSegment.DEPRESSION, rhythm=Rhythm.IRREGULAR)
+
+@pytest.fixture
+def irregular_rhythm_q_wave_reading(make_reading):
+    return make_reading(rhythm=Rhythm.IRREGULAR, q_wave=True)
+
+@pytest.fixture
+def q_wave_high_heart_rate_reading(make_reading):
+    return make_reading(q_wave=True, heart_rate=120.0)
