@@ -1,9 +1,11 @@
+from math import inf, nan
 import pytest
 
-from ecg_interpreter.consts.consts import LOW_HEART_RATE, HIGH_HEART_RATE
+from ecg_interpreter.consts.consts import LOW_HEART_RATE, HIGH_HEART_RATE, MAX_HEART_RATE
 from ecg_interpreter.ecg.heart_rate_analyser import analyze_heart_rate
 from ecg_interpreter.models.interpretation import Diagnosis
 
+EXTREME_HEART_RATE = MAX_HEART_RATE + 1
 NORMAL_HEART_RATE = 85
 
 @pytest.mark.parametrize(
@@ -22,3 +24,18 @@ NORMAL_HEART_RATE = 85
 def test_analyze_heart_rate(heart_rate, expected_diagnosis):
     result = analyze_heart_rate(heart_rate)
     assert result == expected_diagnosis, f"Ожидался диагноз {expected_diagnosis}, получен {result}"
+
+@pytest.mark.parametrize(
+    "invalid_heart_rate, message",
+    [
+        (None, "пустыми"),
+        (-5, "отрицательным"),
+        (EXTREME_HEART_RATE, "невозможно"),
+        (nan, "конечным"),
+        (inf, "невозможно"),
+        (-inf, "отрицательным")
+    ]
+)
+def test_analyze_heart_rate_invalid(invalid_heart_rate, message):
+    with pytest.raises(ValueError, match=message):
+        analyze_heart_rate(invalid_heart_rate)
