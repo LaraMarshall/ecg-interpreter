@@ -1,0 +1,24 @@
+import pytest
+
+from ecg_interpreter.consts.consts import LOW_HEART_RATE, HIGH_HEART_RATE
+from ecg_interpreter.ecg.heart_rate_analyser import analyze_heart_rate
+from ecg_interpreter.models.interpretation import Diagnosis
+
+NORMAL_HEART_RATE = 85
+
+@pytest.mark.parametrize(
+    "heart_rate, expected_diagnosis",
+    [
+        (LOW_HEART_RATE - 1, Diagnosis.BRADYCARDIA),
+        (LOW_HEART_RATE, Diagnosis.NORMAL),
+        (LOW_HEART_RATE + 1, Diagnosis.NORMAL),
+        (NORMAL_HEART_RATE, Diagnosis.NORMAL),
+        (HIGH_HEART_RATE - 1, Diagnosis.NORMAL),
+        (HIGH_HEART_RATE, Diagnosis.NORMAL),
+        (HIGH_HEART_RATE + 1, Diagnosis.TACHYCARDIA)
+    ]
+)
+
+def test_analyze_heart_rate(heart_rate, expected_diagnosis):
+    result = analyze_heart_rate(heart_rate)
+    assert result == expected_diagnosis, f"Ожидался диагноз {expected_diagnosis}, получен {result}"
