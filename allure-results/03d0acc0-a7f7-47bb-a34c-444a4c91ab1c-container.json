@@ -1,0 +1,1 @@
+{"uuid": "b5ef6e7a-d9cb-4a0b-9c9c-b8a10ae75d5b", "children": ["f9631a81-cbd0-47ad-9851-8b579af339e8"], "befores": [{"name": "arrhythmia_reading", "status": "passed", "start": 1795990646034, "stop": 1795990646034}], "afters": [{"name": "arrhythmia_reading::<lambda>", "start": 1795990646035}], "start": 1795990646034, "stop": 1795990646035}

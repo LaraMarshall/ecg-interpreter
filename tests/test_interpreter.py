@@ -1,7 +1,9 @@
 import pytest
+import allure
 from ecg_interpreter.ecg.interpreter import interpret_ecg
 from ecg_interpreter.models.interpretation import Diagnosis, Urgency
 
+@allure.title("Проверка интерпретации ЭКГ: {fixture_name}")
 @pytest.mark.parametrize(
     "fixture_name, expected_diagnosis, expected_urgency",
     [
@@ -21,10 +23,12 @@ def test_interpret_ecg(request: pytest.FixtureRequest, fixture_name, expected_di
     assert result.diagnosis == expected_diagnosis, (f"Ожидался диагноз {expected_diagnosis}, получен {result.diagnosis}")
     assert result.urgency == expected_urgency, (f"Ожидался уровень срочности {expected_urgency}, получен {result.urgency}")
 
+@allure.title("Проверка пустого значения")
 def test_interpret_ecg_empty_data():
     with pytest.raises(ValueError, match="пустыми"):
         interpret_ecg(None)
 
+@allure.title("Проверка приоритетов: {fixture_name}")
 @pytest.mark.parametrize(
     "fixture_name, expected_diagnosis, expected_urgency",
     [
@@ -35,13 +39,13 @@ def test_interpret_ecg_empty_data():
         ("q_wave_high_heart_rate_reading", Diagnosis.PREVIOUS_INFARCTION, Urgency.PLANNED),
     ], ids=["infarction", "suspected_infarction", "ischemia", "arrhythmia", "previous_infarction"]
 )
-
 def test_interpret_ecg_priority(request: pytest.FixtureRequest, fixture_name, expected_diagnosis, expected_urgency):
     data = request.getfixturevalue(fixture_name)
     result = interpret_ecg(data)
     assert result.diagnosis == expected_diagnosis, (f"Ожидался диагноз {expected_diagnosis}, получен {result.diagnosis}")
     assert result.urgency == expected_urgency, (f"Ожидался уровень срочности {expected_urgency}, получен {result.urgency}")
 
+@allure.title("Граничные значения ЧСС: {heart_rate}")
 @pytest.mark.parametrize(
     "heart_rate, expected_diagnosis, expected_urgency",
     [
@@ -54,7 +58,6 @@ def test_interpret_ecg_priority(request: pytest.FixtureRequest, fixture_name, ex
         (300.0, Diagnosis.TACHYCARDIA, Urgency.PLANNED)
     ]
 )
-
 def test_interpret_ecg_boundary(make_reading, heart_rate, expected_diagnosis, expected_urgency):
     reading = make_reading(heart_rate=heart_rate)
     result = interpret_ecg(reading)

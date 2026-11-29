@@ -1,5 +1,6 @@
-from math import inf, nan
 import pytest
+import allure
+from math import inf, nan
 from ecg_interpreter.consts.consts import LOW_HEART_RATE, HIGH_HEART_RATE, MAX_HEART_RATE
 from ecg_interpreter.ecg.heart_rate_analyser import analyze_heart_rate
 from ecg_interpreter.models.interpretation import Diagnosis
@@ -7,6 +8,7 @@ from ecg_interpreter.models.interpretation import Diagnosis
 EXTREME_HEART_RATE = MAX_HEART_RATE + 0.001
 NORMAL_HEART_RATE = 75
 
+@allure.title("Проверка граничных значений ЧСС: {heart_rate}")
 @pytest.mark.parametrize(
     "heart_rate, expected_diagnosis",
     [
@@ -20,11 +22,11 @@ NORMAL_HEART_RATE = 75
         (MAX_HEART_RATE, Diagnosis.TACHYCARDIA)
     ]
 )
-
 def test_analyze_heart_rate(heart_rate, expected_diagnosis):
     result = analyze_heart_rate(heart_rate)
     assert result == expected_diagnosis, f"Ожидался диагноз {expected_diagnosis}, получен {result}"
 
+@allure.title("Проверка негативных сценариев: {invalid_heart_rate}")
 @pytest.mark.parametrize(
     "invalid_heart_rate, message",
     [
