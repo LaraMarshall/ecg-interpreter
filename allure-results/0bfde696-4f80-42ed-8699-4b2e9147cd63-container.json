@@ -1,0 +1,1 @@
+{"uuid": "84bf76b9-ec38-47db-900e-b2940bcb1eb3", "children": ["18c8384d-bec6-459f-932a-1f8125bfcfd2"], "befores": [{"name": "infarction_with_tachycardia_reading", "status": "passed", "start": 1796001778290, "stop": 1796001778290}], "afters": [{"name": "infarction_with_tachycardia_reading::<lambda>", "start": 1796001778291}], "start": 1796001778290, "stop": 1796001778291}

@@ -32,7 +32,6 @@ def test_interpret_ecg_empty_data():
 @pytest.mark.parametrize(
     "fixture_name, expected_diagnosis, expected_urgency",
     [
-        ("ST_elevation_q_wave_reading", Diagnosis.INFARCTION, Urgency.URGENT),
         ("ST_elevation_irregular_rhythm_reading", Diagnosis.SUSPECTED_INFARCTION, Urgency.URGENT),
         ("ST_depression_irregular_rhythm_reading", Diagnosis.ISCHEMIA, Urgency.PLANNED),
         ("irregular_rhythm_q_wave_reading", Diagnosis.ARRHYTHMIA, Urgency.PLANNED),

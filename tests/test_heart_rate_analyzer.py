@@ -6,7 +6,7 @@ from ecg_interpreter.ecg.heart_rate_analyser import analyze_heart_rate, average_
 from ecg_interpreter.models.interpretation import Diagnosis
 
 EXTREME_HEART_RATE = MAX_HEART_RATE + 0.001
-NORMAL_HEART_RATE = 75
+NORMAL_HEART_RATE = 75.0
 
 @allure.title("Проверка граничных значений ЧСС: {heart_rate}")
 @pytest.mark.parametrize(

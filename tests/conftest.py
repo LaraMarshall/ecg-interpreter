@@ -52,10 +52,6 @@ def tachycardia_reading(make_reading):
     return make_reading(heart_rate=120.0)
 
 @pytest.fixture
-def ST_elevation_q_wave_reading(make_reading):
-    return make_reading(st_segment=STSegment.ELEVATION, q_wave=True)
-
-@pytest.fixture
 def ST_elevation_irregular_rhythm_reading(make_reading):
     return make_reading(st_segment=STSegment.ELEVATION, rhythm=Rhythm.IRREGULAR)
 
@@ -70,6 +66,14 @@ def irregular_rhythm_q_wave_reading(make_reading):
 @pytest.fixture
 def q_wave_high_heart_rate_reading(make_reading):
     return make_reading(q_wave=True, heart_rate=120.0)
+
+@pytest.fixture
+def infarction_with_tachycardia_reading(make_reading):
+    return make_reading(st_segment=STSegment.ELEVATION, q_wave=True, heart_rate=120.0)
+
+@pytest.fixture
+def ischemia_with_bradycardia_reading(make_reading):
+    return make_reading(st_segment=STSegment.DEPRESSION, heart_rate=50.0)
 
 @pytest.fixture
 def make_dataset(make_reading):
