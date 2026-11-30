@@ -1,0 +1,1 @@
+{"uuid": "e9c7c8af-0462-4709-838c-b730d07558ac", "children": ["02875454-04ab-4e49-b4d1-894a09d56875"], "befores": [{"name": "q_wave_high_heart_rate_reading", "status": "passed", "start": 1796066630992, "stop": 1796066630992}], "afters": [{"name": "q_wave_high_heart_rate_reading::<lambda>", "start": 1796066630993}], "start": 1796066630992, "stop": 1796066630993}

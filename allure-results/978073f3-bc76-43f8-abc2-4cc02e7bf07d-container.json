@@ -1,0 +1,1 @@
+{"uuid": "802209d7-f46d-46ba-8764-654eca90faab", "children": ["6d4f1158-3048-45cf-ac31-1b1866d62db7"], "befores": [{"name": "ischemia_with_bradycardia_reading", "status": "passed", "start": 1796066631084, "stop": 1796066631084}], "afters": [{"name": "ischemia_with_bradycardia_reading::<lambda>", "start": 1796066631084}], "start": 1796066631084, "stop": 1796066631085}
