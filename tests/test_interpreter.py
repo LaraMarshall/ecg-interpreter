@@ -3,6 +3,8 @@ import allure
 from ecg_interpreter.ecg.interpreter import interpret_ecg
 from ecg_interpreter.models.interpretation import Diagnosis, Urgency
 
+@allure.feature("Анализ ЭКГ")
+@allure.story("Определение диагноза и срочности")
 @allure.title("Проверка интерпретации ЭКГ: {fixture_name}")
 @pytest.mark.parametrize(
     "fixture_name, expected_diagnosis, expected_urgency",
@@ -23,11 +25,15 @@ def test_interpret_ecg(request: pytest.FixtureRequest, fixture_name, expected_di
     assert result.diagnosis == expected_diagnosis, (f"Ожидался диагноз {expected_diagnosis}, получен {result.diagnosis}")
     assert result.urgency == expected_urgency, (f"Ожидался уровень срочности {expected_urgency}, получен {result.urgency}")
 
-@allure.title("Проверка пустого значения")
+@allure.feature("Анализ ЭКГ")
+@allure.story("Валидация некорректных данных")
+@allure.title("Пустые данные вызывают ValueError")
 def test_interpret_ecg_empty_data():
     with pytest.raises(ValueError, match="пустыми"):
         interpret_ecg(None)
 
+@allure.feature("Анализ ЭКГ")
+@allure.story("Приоритеты диагностических признаков")
 @allure.title("Проверка приоритетов: {fixture_name}")
 @pytest.mark.parametrize(
     "fixture_name, expected_diagnosis, expected_urgency",
@@ -36,7 +42,7 @@ def test_interpret_ecg_empty_data():
         ("ST_depression_irregular_rhythm_reading", Diagnosis.ISCHEMIA, Urgency.PLANNED),
         ("irregular_rhythm_q_wave_reading", Diagnosis.ARRHYTHMIA, Urgency.PLANNED),
         ("q_wave_high_heart_rate_reading", Diagnosis.PREVIOUS_INFARCTION, Urgency.PLANNED),
-    ], ids=["infarction", "suspected_infarction", "ischemia", "arrhythmia", "previous_infarction"]
+    ], ids=["suspected_infarction", "ischemia", "arrhythmia", "previous_infarction"]
 )
 def test_interpret_ecg_priority(request: pytest.FixtureRequest, fixture_name, expected_diagnosis, expected_urgency):
     data = request.getfixturevalue(fixture_name)
@@ -44,6 +50,8 @@ def test_interpret_ecg_priority(request: pytest.FixtureRequest, fixture_name, ex
     assert result.diagnosis == expected_diagnosis, (f"Ожидался диагноз {expected_diagnosis}, получен {result.diagnosis}")
     assert result.urgency == expected_urgency, (f"Ожидался уровень срочности {expected_urgency}, получен {result.urgency}")
 
+@allure.feature("Анализ ЭКГ")
+@allure.story("Граничные значения ЧСС")
 @allure.title("Граничные значения ЧСС: {heart_rate}")
 @pytest.mark.parametrize(
     "heart_rate, expected_diagnosis, expected_urgency",

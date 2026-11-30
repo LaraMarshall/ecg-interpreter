@@ -1,0 +1,1 @@
+{"uuid": "de500d33-c42a-4cb6-aa73-5e40ef2e9634", "children": ["9dbc87c8-3a03-4853-92fe-aafcedb033cb"], "befores": [{"name": "suspected_infarction_with_bradycardia", "status": "passed", "start": 1796066631130, "stop": 1796066631130}], "afters": [{"name": "suspected_infarction_with_bradycardia::<lambda>", "start": 1796066631131}], "start": 1796066631130, "stop": 1796066631131}

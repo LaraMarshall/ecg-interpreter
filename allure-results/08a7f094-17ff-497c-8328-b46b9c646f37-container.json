@@ -1,0 +1,1 @@
+{"uuid": "8d642f5f-bc02-4894-a3a4-832a8f2864f3", "children": ["22cb1085-7bcf-418a-ba8c-9f4a709a31e4"], "befores": [{"name": "irregular_rhythm_q_wave_reading", "status": "passed", "start": 1796066630980, "stop": 1796066630980}], "afters": [{"name": "irregular_rhythm_q_wave_reading::<lambda>", "start": 1796066630981}], "start": 1796066630980, "stop": 1796066630981}

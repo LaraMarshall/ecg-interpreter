@@ -1,1 +1,0 @@
-{"uuid": "ea6d8634-2b64-40c0-a01b-ce24f39130ae", "children": ["cef758b3-c44b-435b-8401-89e440dc089e"], "befores": [{"name": "bradycardia_reading", "status": "passed", "start": 1796001778326, "stop": 1796001778326}], "afters": [{"name": "bradycardia_reading::<lambda>", "start": 1796001778327}], "start": 1796001778326, "stop": 1796001778327}

@@ -76,6 +76,18 @@ def ischemia_with_bradycardia_reading(make_reading):
     return make_reading(st_segment=STSegment.DEPRESSION, heart_rate=50.0)
 
 @pytest.fixture
+def arrhythmia_with_tachycardia_reading(make_reading):
+    return make_reading(rhythm=Rhythm.IRREGULAR, heart_rate=120.0)
+
+@pytest.fixture
+def suspected_infarction_with_bradycardia(make_reading):
+    return make_reading(st_segment=STSegment.ELEVATION, heart_rate=50.0)
+
+@pytest.fixture
+def previous_infarction_with_bradycardia(make_reading):
+    return make_reading(q_wave=True, heart_rate=50.0)
+
+@pytest.fixture
 def make_dataset(make_reading):
     def _make(heart_rates: list[float]) -> list[ECGData]:
         return [
